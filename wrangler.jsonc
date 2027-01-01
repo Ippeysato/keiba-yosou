@@ -1,6 +1,0 @@
-// 予想ページ（docs/）をCloudflare Workersに置くための設定。秘密の情報は入れない。
-{
-  "name": "keiba-yosou",
-  "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./docs" }
-}
